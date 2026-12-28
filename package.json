@@ -1,0 +1,20 @@
+poe2-exile-flipper/
+├── app/
+│   ├── api/
+│   │   ├── market/
+│   │   └── league/
+│   ├── page.tsx
+│   ├── layout.tsx
+│   └── globals.css
+├── components/
+│   ├── Dashboard.tsx
+│   ├── CurrencyScanner.tsx
+│   ├── GoldAdvisor.tsx
+│   └── ProfitTable.tsx
+├── lib/
+│   ├── ggg.ts
+│   ├── market.ts
+│   └── calculations.ts
+├── package.json
+├── tsconfig.json
+└── vercel.json
