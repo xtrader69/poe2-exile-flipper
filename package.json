@@ -1,20 +1,27 @@
-poe2-exile-flipper/
-├── app/
-│   ├── api/
-│   │   ├── market/
-│   │   └── league/
-│   ├── page.tsx
-│   ├── layout.tsx
-│   └── globals.css
-├── components/
-│   ├── Dashboard.tsx
-│   ├── CurrencyScanner.tsx
-│   ├── GoldAdvisor.tsx
-│   └── ProfitTable.tsx
-├── lib/
-│   ├── ggg.ts
-│   ├── market.ts
-│   └── calculations.ts
-├── package.json
-├── tsconfig.json
-└── vercel.json
+
+{
+  "name": "poe2-exile-flipper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.1.0",
+    "typescript": "^5.7.0"
+  }
+}
